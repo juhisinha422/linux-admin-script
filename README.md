@@ -39,7 +39,7 @@ A comprehensive shell script designed to simplify and automate common Linux admi
 ### 1. Clone the Repository
 Clone this repository to your Linux server or local machine.
 ```bash
-git clone https://github.com/graj902/linux-admin-script.git
+git clone https://github.com/juhisinha422/linux-admin-script.git
 cd linux-admin-script
 
 2. Make the Script Executable
