@@ -1,0 +1,11 @@
+
+Linux User Management & Backup Automation Script
+
+This is your "elevator pitch" for the project. You need to describe the project and, more importantly, what you learned and accomplished. Copy and paste this text:
+Developed a comprehensive shell script to automate critical Linux administration tasks. The script features an interactive, menu-driven interface for user management (add, delete, modify), group management, and creating timestamped backups of specified directories.
+Key Skills Demonstrated:
+• Automation: Wrote modular functions to automate multi-step processes like user creation and backups.
+• Shell Scripting: Utilized Bash features including loops, conditional logic (if/case), functions, and user input (read).
+• Linux System Administration: Worked directly with core system commands like useradd, userdel, groupadd, usermod, and tar.
+• Version Control: Maintained a clean, professional Git history with feature-based commits and managed the project on GitHub.
+This project streamlined common sysadmin tasks, improved efficiency, and reinforced security best practices through automation.
